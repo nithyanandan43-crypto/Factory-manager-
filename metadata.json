@@ -1,0 +1,6 @@
+{
+  "name": "Factory Manager",
+  "description": "Small factory management app for daily production entry, worker attendance & wages, daily expenses, profit & loss reports, PDF/Excel export, and WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
